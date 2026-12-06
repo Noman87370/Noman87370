@@ -481,10 +481,6 @@ IoT-based intelligent street lighting management system.
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noman87370&layout=compact&theme=merko&hide_border=true"/>
 
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=Noman87370&theme=merko&hide_border=true"/>
-
 </div>
 
 ---
