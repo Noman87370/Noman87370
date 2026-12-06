@@ -1,269 +1,346 @@
+
+<!-- ================= HEADER ================= -->
+
 <div align="center">
-
-# Abdullah Al Noman
-
-### Medical Engineering M.Sc. @ FAU Erlangen-Nürnberg 🇩🇪
-
-**Computer Vision | Deep Learning | Medical Imaging | Medical Robotics**
-
-<p>
-  <img src="https://img.shields.io/badge/Researcher-9%20Peer--Reviewed%20Publications-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-Medical%20AI-green?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Location-Germany-orange?style=for-the-badge"/>
-</p>
-
-<p>
-  <a href="mailto:Abdullahnomanal9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/a-al-noman">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://orcid.org/0009-0002-8844-1830">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Noman87370">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=003D32&height=180&section=header&text=Abdullah%20Al%20Noman&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Medical%20Engineering%20%7C%20AI%20Researcher&descAlignY=60&descSize=17" width="100%"/>
 </div>
 
+<!-- ================= NAVIGATION ================= -->
+
+<div align="center">
+  <a href="#about">About</a> &nbsp; • &nbsp;
+  <a href="#research">Research</a> &nbsp; • &nbsp;
+  <a href="#education">Education</a> &nbsp; • &nbsp;
+  <a href="#experience">Experience</a> &nbsp; • &nbsp;
+  <a href="#publications">Papers</a> &nbsp; • &nbsp;
+  <a href="#projects">Projects</a> &nbsp; • &nbsp;
+  <a href="#skills">Skills</a> &nbsp; • &nbsp;
+  <a href="#contact">Contact</a>
+</div>
+
+<br/>
+
+<!-- ================= ABOUT ================= -->
+
+<a id="about"></a>
+
+<table>
+<tr>
+<td width="30%" align="center" valign="top">
+
+<img src="https://github.com/Noman87370.png" width="180" style="border-radius:50%;" />
+
+### Abdullah Al Noman
+
+**Medical Engineering Researcher**
+
+FAU Erlangen-Nürnberg 🇩🇪
+
+<br/>
+
+<a href="mailto:abdullahnomanal9@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-00574B?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Noman87370">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/a-al-noman">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://orcid.org/0009-0002-8844-1830">
+<img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="70%" valign="middle">
+
+## About Me
+
+I am a Master's student in **Medical Engineering (Medical Robotics)** at **Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany**. I hold a Bachelor's degree in Computer and Communication Engineering.
+
+My research interests lie in **Artificial Intelligence, Computer Vision, Deep Learning, and Medical Image Analysis**. I have contributed to research publications involving deepfake detection, brain tumor classification, cybersecurity, and intelligent IoT systems.
+
+My goal is to develop reliable AI-based solutions for healthcare, medical imaging, and medical robotics.
+
+<br/>
+
+[![Download CV](https://img.shields.io/badge/Download-My_CV-00574B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](YOUR_CV_LINK)
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 👨‍💻 About Me
+<!-- ================= RESEARCH & EDUCATION ================= -->
 
-I am a Master's student in **Medical Engineering (Medical Robotics)** at **Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany**, with a Bachelor's degree in Computer and Communication Engineering.
+<a id="research"></a>
 
-My research focuses on **Deep Learning for Computer Vision, Medical Image Analysis, and Object Detection**. I have contributed to 9 peer-reviewed publications across IEEE, Springer, Wiley, and MDPI, including research in deepfake detection, brain tumor classification, intrusion detection, and intelligent IoT systems.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-One of my research projects achieved **98.83% accuracy in MRI-based brain tumor classification**.
+## Research Interests
 
-I am particularly interested in developing reliable, efficient, and real-time AI systems for healthcare, medical imaging, surgical robotics, and image-guided interventions.
+- Artificial Intelligence
+- Medical Image Analysis
+- Computer Vision
+- Deep Learning
+- MRI Image Classification
+- Medical and Surgical Robotics
+- Object Detection and YOLO
+- Healthcare AI
+- Large Language Models
+- Agentic AI
 
-### 🎯 Current Research Interests
+</td>
 
-- 🧠 AI-driven Medical Imaging
-- 👁️ Computer Vision and Deep Learning
-- 🩻 MRI Image Analysis and Biomedical Image Classification
-- 🤖 Medical and Surgical Robotics
-- 🎯 Image-Guided Interventions
-- 🔍 Object Detection and YOLO Architectures
-- 🧬 Healthcare AI and Intelligent Systems
-- 🤖 Large Language Models and Agentic AI
+<td width="50%" valign="top">
 
-### 💼 Currently Open To
+<a id="education"></a>
 
-- Working Student (Werkstudent)
-- Student Research Assistant (HiWi / Wissenschaftliche Hilfskraft)
-- Research Assistant Opportunities
-- AI, Computer Vision and Medical Imaging Research Collaborations
+## Education
+
+🎓 **M.Sc. Medical Engineering**
+
+Friedrich-Alexander-Universität Erlangen-Nürnberg
+
+Specialization: Medical Robotics
+
+2026 – 2028
+
+<br/>
+
+🎓 **B.Sc. Computer and Communication Engineering**
+
+International Islamic University Chittagong
+
+CGPA: 3.72 / 4.00
+
+2021 – 2025
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎓 Education
+<!-- ================= EXPERIENCE ================= -->
 
-**Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)**
+<a id="experience"></a>
 
-M.Sc. in Medical Engineering  
-Specialization: Medical Robotics  
-April 2026 – April 2028
-
-**International Islamic University Chittagong (IIUC)**
-
-B.Sc. in Computer and Communication Engineering (CCE)  
-April 2021 – April 2025  
-CGPA: 3.72/4.00
-
----
-
-## 🔬 Research & Professional Experience
+## Research & Professional Experience
 
 ### Independent Researcher
 **November 2024 – March 2026**
 
-- Conducted independent research in Machine Learning, Computer Vision, and IoT systems.
-- Contributed to 9 peer-reviewed publications during 2025–2026 across IEEE, Springer, Wiley, and MDPI.
-- Served as first author on 2 publications.
-- Developed and evaluated deep learning models for intelligent detection and classification tasks.
-- Worked on research involving medical imaging, cybersecurity, and intelligent systems.
+- Conducted research in Machine Learning, Computer Vision, and IoT.
+- Contributed to 9 peer-reviewed publications.
+- Developed deep learning models for detection and classification tasks.
+- Worked on medical imaging, cybersecurity, and intelligent systems.
 
 ### Undergraduate Researcher | IIUC
 **March 2024 – October 2024**
 
 - Conducted research in Machine Learning and Computer Vision.
-- Developed and evaluated models through structured experimentation.
-- Built object detection and image analysis pipelines.
-- Used Python, C/C++, and MATLAB for technical development.
-- Analyzed experimental results and performed iterative model improvements.
+- Developed image classification and object detection models.
+- Performed model evaluation and experimental analysis.
 
 ### Teaching Assistant | IIUC
 **March 2024 – October 2024**
 
-- Assisted in teaching Basic Electronics, Fiber Optic Communication, and Machine Learning.
-- Supported laboratory activities for 45+ undergraduate students.
-- Designed laboratory exercises and prepared course materials.
-- Assisted with practical learning activities and grading assessments.
-
-### CCE Club, IIUC
-
-**Finance Secretary | January 2024 – June 2024**
-- Managed financial records, budgeting, and expense tracking.
-
-**Member Secretary | July 2023 – December 2023**
-- Supported club administration, coordinated activities, and maintained records.
-
-**Member | January 2023 – June 2023**
-- Participated in student engagement and engineering-related activities.
+- Assisted in Basic Electronics, Fiber Optic Communication, and Machine Learning laboratories.
+- Supported practical learning activities for 45+ students.
+- Prepared laboratory materials and assisted with assessments.
 
 ---
 
-## 🛠️ Technical Skills
+<!-- ================= PUBLICATIONS ================= -->
 
-### Programming Languages
+<a id="publications"></a>
+
+## Selected Research Publications
+
+**01. Deepfake Detection**
+
+A YOLO Enhanced Deep Learning Model for Efficient and Scalable DeepFake Detection for Real-Time Facial Forgery Recognition in Digital Media.
+
+Published in Discover Computing (2026).
+
+[View Publication](https://doi.org/10.1007/s10791-026-10477-3)
+
+**02. Brain Tumor Classification**
+
+A Hybrid Res-BRNet Architecture for MRI-Based Brain Tumor Classification.
+
+Achieved 98.83% classification accuracy.
+
+**03. Intrusion Detection**
+
+A Novel CNN-BiLSTM Model with MultiHead Attention for Efficient Intrusion Detection.
+
+**04. Diabetic Retinopathy Detection**
+
+YOLOv10-Based Dual-Head Deep Learning for Diabetic Retinopathy Diagnosis.
+
+**05. Deepfake Research Review**
+
+Research on Deepfake Detection Techniques and Their Applications.
+
+[View Publication](https://doi.org/10.1155/2025/8883527)
+
+**06. Smart Street Lighting**
+
+Design and Implement IoT-Based Intelligent Manageable Smart Street Lighting Systems for Future Smart City.
+
+[View Publication](https://doi.org/10.3390/ASEC2023-15535)
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+<a id="projects"></a>
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Scam Job Posting Detector
+
+Machine learning-based job scam detection using TF-IDF and classification models.
+
+**Technologies:** Python, Scikit-learn, NLP
+
+[GitHub Repository](https://github.com/Noman87370/scam-job-posting-detector)
+
+[Live Demo](https://scam-job-detector-hob9.onrender.com/)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🔬 Medical Image Classification
+
+Deep learning approaches for MRI brain tumor classification.
+
+**Technologies:** Python, CNN, Res-BRNet
+
+[GitHub Profile](https://github.com/Noman87370)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🚦 Smart Traffic Light System
+
+Intelligent traffic light control system using simulation and embedded systems.
+
+**Technologies:** Proteus, Electronics
+
+[GitHub Repository](https://github.com/Noman87370/Smart-Traffic-Light-Control-System)
+
+</td>
+
+<td width="50%" valign="top">
+
+### 💡 Smart Street Lighting
+
+IoT-based intelligent street lighting management system.
+
+**Technologies:** Arduino, NodeMCU, IoT
+
+[GitHub Profile](https://github.com/Noman87370)
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= SKILLS ================= -->
+
+<a id="skills"></a>
+
+## Technical Skills
+
+**Programming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,matlab"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,matlab" />
 </p>
 
-### AI, Machine Learning & Deep Learning
+**AI, Machine Learning & Computer Vision**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" />
 </p>
 
-- Machine Learning
-- Deep Learning
-- Convolutional Neural Networks (CNN)
-- CNN-BiLSTM and Attention Mechanisms
-- YOLOv8, YOLOv9, YOLOv10 and YOLOv11
-- Computer Vision
-- Object Detection
-- Image Classification
-- Medical Image Analysis
-- Image Processing
-
-### Data Science & Development Tools
+**Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,anaconda,jupyter,git,github,linux,vscode,docker"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,docker,anaconda" />
 </p>
 
-- NumPy, Pandas, Matplotlib
-- Scikit-learn
-- Roboflow
-- Google Colab
-- Jupyter Notebook
-- Git and GitHub
-
-### IoT & Embedded Systems
+**IoT & Embedded Systems**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi"/>
-</p>
-
-- ESP32 Microcontrollers
-- NodeMCU
-- Blynk
-- Sensor-Based IoT Systems
-- Embedded Systems
-
----
-
-## 📚 Selected Research Publications
-
-### 1. Deepfake Detection
-
-**A YOLO Enhanced Deep Learning Model for Efficient and Scalable Deepfake Detection for Real-Time Facial Forgery Recognition in Digital Media.**
-
-Research focused on applying YOLO-based deep learning techniques for efficient facial forgery detection.
-
-### 2. Brain Tumor Classification
-
-**A Hybrid Res-BRNet Architecture for Efficient and Accurate Brain Tumor Classification.**
-
-MRI-based brain tumor classification research, achieving 98.83% accuracy.
-
-### 3. Intrusion Detection
-
-**A Novel CNN-BiLSTM Model with MultiHead Attention for Efficient Intrusion Detection.**
-
-Research on intelligent network intrusion detection using deep learning and attention mechanisms.
-
-### 4. IoT-Based Transformer Monitoring
-
-**Design and Implementation IoT-Driven Distribution Transformer Health Monitoring System for the Smart Power Grid.**
-
-Published in Engineering Proceedings, 2025.
-
-### 5. Smart Street Lighting
-
-**Design and Implement IoT-Based Intelligent Manageable Smart Street Lighting Systems for Future Smart City.**
-
-Published in Engineering Proceedings, 2023.
-
-### 6. Face Recognition
-
-**Face Recognition Using Pre-Trained CNN Embeddings and a Custom Deep Neural Network.**
-
-Research involving facial feature extraction and deep neural network-based recognition.
-
----
-
-## 💡 Featured Projects
-
-| Project | Technologies |
-|---|---|
-| YOLO-Based Deepfake Detection | Python, YOLO, Deep Learning |
-| MRI Brain Tumor Classification | CNN, Res-BRNet |
-| Diabetic Retinopathy Diagnosis | YOLOv10, Computer Vision |
-| Intelligent Intrusion Detection | CNN-BiLSTM, Attention |
-| Smart Street Lighting | IoT, NodeMCU |
-| Transformer Health Monitoring | IoT, Sensors |
-| Smart Blind Stick | ESP32 / NodeMCU |
-| Obstacle Avoiding Car | Embedded Systems |
-
----
-
-## 🏆 Certifications
-
-- International English Language Testing System (IELTS)
-- Machine Learning in Python Environment
-- Data Science
-- Learn Python 3 Course
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/a-al-noman">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:Abdullahnomanal9@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://orcid.org/0009-0002-8844-1830">
-<img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=for-the-badge&logo=orcid"/>
-</a>
-
-<a href="https://github.com/Noman87370">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
-</a>
-
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 </p>
 
 ---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## GitHub Statistics
 
 <div align="center">
 
-### 🤝 Let's Collaborate!
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Noman87370&show_icons=true&theme=merko&hide_border=true&count_private=true" />
 
-I am interested in research collaborations and innovative projects at the intersection of Artificial Intelligence, Medical Imaging, Computer Vision, and Medical Robotics.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noman87370&layout=compact&theme=merko&hide_border=true" />
 
-**Building intelligent healthcare solutions through research, innovation, and code.** 🚀
+<br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Noman87370&theme=merko&hide_border=true" />
+
+</div>
+
+---
+
+<!-- ================= CONTACT ================= -->
+
+<a id="contact"></a>
+
+<div align="center">
+
+## Let's Connect
+
+I am interested in research collaborations and opportunities in Artificial Intelligence, Medical Imaging, Computer Vision, and Medical Robotics.
+
+<a href="mailto:abdullahnomanal9@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-00574B?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/a-al-noman">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://orcid.org/0009-0002-8844-1830">
+<img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Building intelligent healthcare solutions through research, innovation, and code.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=003D32&height=100&section=footer" width="100%"/>
 
 </div>
