@@ -7,12 +7,6 @@
 **Computer Vision | Deep Learning | Medical Imaging | Medical Robotics**
 
 <p>
-  <a href="https://noman87370.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-noman87370.github.io-00574a?style=for-the-badge&logo=githubpages&logoColor=white"/>
-  </a>
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/Researcher-9%20Peer--Reviewed%20Publications-blue?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Focus-Medical%20AI-green?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Location-Germany-orange?style=for-the-badge"/>
@@ -46,8 +40,6 @@ My research focuses on **Deep Learning for Computer Vision, Medical Image Analys
 One of my research projects achieved **98.83% accuracy in MRI-based brain tumor classification**.
 
 I am particularly interested in developing reliable, efficient, and real-time AI systems for healthcare, medical imaging, surgical robotics, and image-guided interventions.
-
-🌐 **See my full portfolio: [noman87370.github.io](https://noman87370.github.io)**
 
 ### 🎯 Current Research Interests
 
@@ -245,10 +237,6 @@ Research involving facial feature extraction and deep neural network-based recog
 ## 🌐 Connect With Me
 
 <p align="center">
-
-<a href="https://noman87370.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-00574a?style=for-the-badge&logo=githubpages&logoColor=white"/>
-</a>
 
 <a href="https://www.linkedin.com/in/a-al-noman">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
