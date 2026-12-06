@@ -1,4 +1,8 @@
 
+<!-- ================================================= -->
+<!-- ABDULLAH AL NOMAN | ACADEMIC PORTFOLIO             -->
+<!-- ================================================= -->
+
 <!-- ================= HEADER ================= -->
 
 <div align="center">
@@ -20,6 +24,12 @@
 <a href="#skills">Skills</a> &nbsp; • &nbsp;
 <a href="#contact">Contact</a>
 
+<br/><br/>
+
+<a href="https://scholar.google.com/citations?user=5GJtKpQAAAAJ&hl=en">
+<img src="https://img.shields.io/badge/⟡_RESEARCH_DOSSIER-00574B?style=for-the-badge&logo=googlescholar&logoColor=white" />
+</a>
+
 </div>
 
 <br/>
@@ -30,6 +40,7 @@
 
 <table>
 <tr>
+
 <td width="30%" align="center" valign="middle">
 
 <img src="https://github.com/Noman87370.png" width="180" />
@@ -61,7 +72,7 @@ FAU Erlangen-Nürnberg 🇩🇪
 <br/><br/>
 
 <a href="https://github.com/Noman87370/Noman87370/raw/refs/heads/main/Abdullah_Al_Noman_CV.pdf">
-<img src="https://img.shields.io/badge/Download-My_CV-00574B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+<img src="https://img.shields.io/badge/↓_DOWNLOAD_MY_CV-00574B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
 </a>
 
 </td>
@@ -79,6 +90,7 @@ One of my research projects achieved **98.83% accuracy in MRI-based brain tumor 
 I am particularly interested in developing reliable AI systems for healthcare, medical imaging, surgical robotics, and image-guided interventions.
 
 </td>
+
 </tr>
 </table>
 
@@ -146,6 +158,7 @@ April 2021 – April 2025
 ## Research & Professional Experience
 
 ### Independent Researcher
+
 **November 2024 – March 2026**
 
 - Conducted independent research in Machine Learning, Computer Vision, and IoT systems.
@@ -154,6 +167,7 @@ April 2021 – April 2025
 - Worked on medical imaging, cybersecurity, and intelligent systems.
 
 ### Undergraduate Researcher | IIUC
+
 **March 2024 – October 2024**
 
 - Conducted research in Machine Learning and Computer Vision.
@@ -162,6 +176,7 @@ April 2021 – April 2025
 - Analyzed experimental results and performed model improvements.
 
 ### Teaching Assistant | IIUC
+
 **March 2024 – October 2024**
 
 - Assisted in Basic Electronics, Fiber Optic Communication, and Machine Learning laboratories.
