@@ -473,15 +473,7 @@ IoT-based intelligent street lighting management system.
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
-## GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Noman87370&show_icons=true&theme=merko&hide_border=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noman87370&layout=compact&theme=merko&hide_border=true"/>
-
-</div>
 
 ---
 
